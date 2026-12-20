@@ -104,14 +104,14 @@ who builds products that feel **smooth, interactive, and delightful** and that a
 ## 🔄 How I Build Products
  
 ```mermaid
-flowchart TD
-    A["🔍 1. Research the Idea"] --> B["📝 2. Build a Careful SRS"]
-    B --> C["🎨 3. Design UI/UX"]
-    C --> D["🧰 4. Choose the Best Tools"]
-    D --> E["⚙️ 5. Start Building"]
-    E --> F["🧪 6. Test and Fix Bugs"]
-    F --> G["🚀 7. Deploy"]
-    G --> H["📚 8. Document Everything"]
+flowchart LR
+    A["🔍 1<br/>Research<br/>the Idea"] --> B["📝 2<br/>Build a<br/>Careful SRS"]
+    B --> C["🎨 3<br/>Design<br/>UI/UX"]
+    C --> D["🧰 4<br/>Choose the<br/>Best Tools"]
+    D --> E["⚙️ 5<br/>Start<br/>Building"]
+    E --> F["🧪 6<br/>Test and<br/>Fix Bugs"]
+    F --> G["🚀 7<br/>Deploy"]
+    G --> H["📚 8<br/>Document<br/>Everything"]
  
     F -. "bugs found: fix again" .-> E
     G -. "new updates" .-> E
