@@ -250,12 +250,16 @@ An **AI-powered job matching & recruitment platform** with resume skill extracti
 
 ---
 
-## 🏆 GitHub Trophies
-
+## 🏆 Achievements
+ 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Dipteskundu&theme=radical&no-frame=true&no-bg=true&row=1&column=7" alt="GitHub Trophies" />
+  <img src="https://img.shields.io/badge/🎓_CGPA-3.94%20%2F%204.00-FF6EC7?style=for-the-badge" alt="GPA 3.94" />
+  <img src="https://img.shields.io/badge/📜_Certified-MERN%20Stack-8A2BE2?style=for-the-badge" alt="MERN Stack Certified" />
+  <img src="https://img.shields.io/badge/💼_Internships-2%20Completed-FF6EC7?style=for-the-badge" alt="2 Internships" />
+  <img src="https://img.shields.io/badge/🚀_Live%20Projects-3%20Deployed-8A2BE2?style=for-the-badge" alt="3 Live Projects" />
+  <img src="https://img.shields.io/badge/🤝_Role-Campus%20Team%20Secretary-FF6EC7?style=for-the-badge" alt="Campus Team Secretary" />
 </p>
-
+ 
 ---
 
 ## 📊 GitHub Stats
