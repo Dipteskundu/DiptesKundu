@@ -6,10 +6,10 @@
 </p>
 
 <p align="center">
-  <img width="20%" src="https://i.ibb.co/b5B0rTxc/127511291.png" alt="Diptes Kumar Kundu Profile Picture" />
+  <img width="20%" src="./Public/ProfilePicture.png" alt="Diptes Kumar Kundu Profile Picture" />
 </p>
 
-<h3 align="center">👋 Hey there, I'm Diptes! Welcome to my little corner of GitHub</h3>
+<h3 align="center">👋 Hey there, I'm Diptes! Welcome to my little corner of GitHub 🌈</h3>
 
 <p align="center">
   <img src="https://img.shields.io/badge/MERN-Developer-FF6EC7?style=for-the-badge&logo=mongodb&logoColor=white" alt="MERN Developer" />
@@ -102,24 +102,25 @@ who builds products that feel **smooth, interactive, and delightful** and that a
 ---
 
 ## 🔄 How I Build Products
-
+ 
 ```mermaid
-flowchart LR
-    A["💡 Idea"] --> B["🔍 Market Research"]
-    B --> C["📝 SRS and Planning"]
-    C --> D["🎨 UI/UX Design"]
-    D --> E["⚙️ Build with MERN"]
-    E --> F["🚀 Deploy"]
-    F --> G["📈 Improve"]
-    G -.-> B
-    style A fill:#FF6EC7,color:#fff,stroke:none
-    style B fill:#E056D6,color:#fff,stroke:none
-    style C fill:#C13FE0,color:#fff,stroke:none
-    style D fill:#A02EE6,color:#fff,stroke:none
-    style E fill:#8A2BE2,color:#fff,stroke:none
-    style F fill:#5B7FF0,color:#fff,stroke:none
-    style G fill:#00A8D6,color:#fff,stroke:none
+flowchart TD
+    A["🔍 1. Research the Idea"] --> B["📝 2. Build a Careful SRS"]
+    B --> C["🎨 3. Design UI/UX"]
+    C --> D["🧰 4. Choose the Best Tools"]
+    D --> E["⚙️ 5. Start Building"]
+    E --> F["🧪 6. Test and Fix Bugs"]
+    F --> G["🚀 7. Deploy"]
+    G --> H["📚 8. Document Everything"]
+ 
+    F -. "bugs found: fix again" .-> E
+    G -. "new updates" .-> E
+    H -. "improve and update again" .-> A
+ 
+    classDef step fill:#FF6EC7,stroke:#FF6EC7,color:#111,font-weight:bold
+    class A,B,C,D,E,F,G,H step
 ```
+ 
 
 ---
 
@@ -213,10 +214,10 @@ I don't just write code. I understand **why** a product exists and **who** it se
 
 ## 🌸 Featured Projects
 
-### 🌾 FarmPath - Smart Agriculture & Farm-to-Market Platform
+### FarmPath - Smart Agriculture & Farm-to-Market Platform
 
 <!-- 👇 Add your FarmPath screenshot link here -->
-<img align="center" width="60%" src="ADD_FARMPATH_IMAGE_LINK_HERE" alt="FarmPath Screenshot">
+<img align="center" width="60%" src="./Public/Farmpath.png" alt="FarmPath Screenshot">
 
 A full-stack platform connecting **farmers, buyers, suppliers and admins**, covering farm & crop management, **AI crop recommendations**, a marketplace, buyer demand matching, orders, weather alerts, expense tracking and training courses.
 
@@ -224,25 +225,25 @@ A full-stack platform connecting **farmers, buyers, suppliers and admins**, cove
 - 🛠️ **Backend:** Express.js, MongoDB / Mongoose, JWT, 25+ modules
 - 🌍 Bangla + English support · Light/Dark mode · Stripe payments · Weather API
 
-🔗 **Live:** https://farmpath.vercel.app/  
-🔗 **GitHub:** https://github.com/Dipteskundu
+🔗 **Live:** https://farmpath-bd.vercel.app/  
+🔗 **GitHub:** https://github.com/Dipteskundu/FarmPath
 
 ---
 
-### ✨ SkillMatch AI
+### JobMatch AI
 
-<img align="center" width="60%" src="https://i.ibb.co.com/mrjMxWSn/Screenshot-2026-05-20-235211.png" alt="SkillMatch AI Screenshot">
+<img align="center" width="60%" src="./Public/JobmatchAI.png" alt="SkillMatch AI Screenshot">
 
 An **AI-powered job matching & recruitment platform** with resume skill extraction, assessments and a **0–100 Hiring Fit Score**.
 
-🔗 **Live:** https://skillmatchai-phi.vercel.app/  
-🔗 **GitHub:** https://github.com/Dipteskundu/SkillMatch-AI
+🔗 **Live:** https://jobmatch-ai-rust.vercel.app/  
+🔗 **GitHub:** https://github.com/Dipteskundu/JobMatch-AI
 
 ---
 
 ### ✨ eTuitionBd
 
-<img align="center" width="60%" src="https://i.ibb.co.com/QjJj0BM1/Screenshot-2026-05-20-235400.png" alt="eTuitionBd Screenshot">
+<img align="center" width="60%" src="./Public/etuitionBD.png" alt="eTuitionBd Screenshot">
 
 🔗 **Live:** https://etuitionbd-the-best-tuition-media.netlify.app/  
 🔗 **GitHub:** https://github.com/Dipteskundu/eTuitionBd
