@@ -9,7 +9,7 @@
   <img width="20%" src="https://i.ibb.co/b5B0rTxc/127511291.png" alt="Diptes Kumar Kundu Profile Picture" />
 </p>
 
-<h3 align="center">👋 Hey there, I'm Diptes! Welcome to my little corner of GitHub 🌈</h3>
+<h3 align="center">👋 Hey there, I'm Diptes! Welcome to my little corner of GitHub</h3>
 
 <p align="center">
   <img src="https://img.shields.io/badge/MERN-Developer-FF6EC7?style=for-the-badge&logo=mongodb&logoColor=white" alt="MERN Developer" />
